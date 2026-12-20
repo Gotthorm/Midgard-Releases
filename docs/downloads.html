@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads - Midgard</title>
+<meta name="description" content="Download Midgard for Windows and macOS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- header -->
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Midgard</a>
+    <nav>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="downloads.html" aria-current="page">Downloads</a>
+      <a href="devlog.html">Dev log</a>
+    </nav>
+  </div>
+</header>
+<!-- /header -->
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>Downloads</h2>
+    <p class="lead">The latest build of Midgard. Every release, with its changes, is on the
+    <a href="https://github.com/Gotthorm/Midgard-Releases/releases">releases page</a>.</p>
+
+    <div class="note">These are early development builds, made by an automated build server, and
+    they haven't been tried on real Windows or Mac hardware yet. Expect rough edges, and please report
+    what you find.</div>
+
+    <div class="downloads">
+      <div class="download">
+        <h3>Windows</h3>
+        <p>64-bit Windows 10 or 11. Needs a graphics driver with Vulkan 1.3 (any recent NVIDIA, AMD
+        or Intel driver).</p>
+        <a class="button" href="https://github.com/Gotthorm/Midgard-Releases/releases/latest/download/Midgard-windows-x64.zip">Download for Windows</a>
+      </div>
+      <div class="download">
+        <h3>macOS</h3>
+        <p>Apple silicon (M1 and later), macOS 13.3 or later. Vulkan runs on Metal through MoltenVK,
+        which is included.</p>
+        <a class="button" href="https://github.com/Gotthorm/Midgard-Releases/releases/latest/download/Midgard-macos-arm64.tar.gz">Download for macOS</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Getting started</h2>
+    <p>Unpack the download and keep its files together: Midgard, the WorldBuilder library and
+    <code>Assets.pak</code> (all the game's data).</p>
+    <p><strong>The first run makes a world.</strong> When there's no world yet, Midgard offers to
+    generate one and says about how long it takes. The default world (256 &times; 256 tiles) takes about
+    20 minutes and 1.2 GB on a 4-core, 8-thread PC. For a small world that's ready in seconds, start
+    it with a seed and a size, for example:</p>
+    <pre>Midgard 42 --size 32</pre>
+    <p>Worlds are kept in your own Terrain folder, one folder per seed:</p>
+    <table>
+      <tr><th>Windows</th><td><code>%LOCALAPPDATA%\Midgard\Terrain</code></td></tr>
+      <tr><th>macOS</th><td><code>~/Library/Application Support/Midgard/Terrain</code></td></tr>
+    </table>
+    <p><strong>macOS:</strong> Midgard isn't notarised. If macOS refuses to open it, run this once in
+    the unpacked folder:</p>
+    <pre>xattr -dr com.apple.quarantine .</pre>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Controls</h2>
+    <table>
+      <tr><th>W A S D</th><td>Move (Shift to run), Space to jump</td></tr>
+      <tr><th>Mouse</th><td>Look; left button to attack (hold to draw the bow), right button to block</td></tr>
+      <tr><th>1 &ndash; 0</th><td>Arm the item on that key, or eat it</td></tr>
+      <tr><th>F</th><td>Pick up, or add wood to a fire</td></tr>
+      <tr><th>Mouse wheel</th><td>Zoom the camera; V switches first and third person</td></tr>
+      <tr><th>Tab</th><td>Inventory and Basic Crafting</td></tr>
+      <tr><th>Hammer</th><td>Armed, a right click opens Advanced Crafting (campfires)</td></tr>
+      <tr><th>M</th><td>Mini map</td></tr>
+      <tr><th>Esc</th><td>Free the mouse (menu bar: File &gt; Open World)</td></tr>
+    </table>
+  </div>
+</section>
+</main>
+
+<!-- footer -->
+<footer class="site">
+  <div class="wrap">
+    <p>Midgard, built on the Asgard engine. Screenshots are from the game.</p>
+    <p>Tree and plant models by <a href="https://quaternius.com/">Quaternius</a> (CC0), via <a href="https://poly.pizza/">Poly Pizza</a>.
+    "Poplar Tree" by Poly by Google, <a href="https://creativecommons.org/licenses/by/3.0/">CC-BY 3.0</a>, via <a href="https://poly.pizza/m/2y-Cl3E7lMf">Poly Pizza</a> (leaves recoloured).
+    Character rig and animations from <a href="https://www.mixamo.com/">Mixamo</a>.</p>
+  </div>
+</footer>
+<!-- /footer -->
+</body>
+</html>
