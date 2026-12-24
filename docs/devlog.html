@@ -27,11 +27,66 @@
 <section class="devlog">
   <div class="wrap">
     <h2>Dev log</h2>
-    <p class="lead">Every change to Midgard and its engine, newest first: 203 so far. The number
+    <p class="lead">Every change to Midgard and its engine, newest first: 238 so far. The number
     after each is the version it made.</p>
+    <div class="day">
+      <div class="date">24 December 2026</div>
+      <ul>
+        <li>Website: the dev log updates with every release; boats, maps and sound on the pages<span class="version">0.3.114</span></li>
+        <li>README: packages are kept 2 days<span class="version">0.3.113</span></li>
+        <li>Build: keep the packages 2 days (they&#x27;re published as releases)<span class="version">0.3.112</span></li>
+        <li>Audio: weather, sea and wildlife<span class="version">0.3.111</span></li>
+        <li>Audio: fires and boats<span class="version">0.3.110</span></li>
+        <li>Audio: voices, trees, items, crafting and the interface<span class="version">0.3.109</span></li>
+        <li>Movement: landing on a slope down at a run counts as landing<span class="version">0.3.108</span></li>
+        <li>Audio: sound engine, footsteps, fighting and the bow<span class="version">0.3.107</span></li>
+        <li>Water: lit by fires<span class="version">0.3.106</span></li>
+        <li>Water: the sea&#x27;s shallows hide their bed<span class="version">0.3.105</span></li>
+        <li>Items: add_torch debug command<span class="version">0.3.104</span></li>
+        <li>Boats: the camera draws back on getting in, by the boat&#x27;s length<span class="version">0.3.103</span></li>
+        <li>Skiff: a torch on the stern that lights at dusk and goes out at dawn<span class="version">0.3.102</span></li>
+        <li>Weather: wind_min debug command keeps the wind at least that strong<span class="version">0.3.101</span></li>
+        <li>Boats: sails closer to the wind and carries its way through a tack<span class="version">0.3.100</span></li>
+        <li>Boats: a rudder that stays where it&#x27;s left, a boat display, and a wake from the bow<span class="version">0.3.99</span></li>
+        <li>Boats: debug test speed, W faster and S slower with the sail down<span class="version">0.3.98</span></li>
+        <li>Boats: spray off the bow, stronger with speed and as the bow drops<span class="version">0.3.97</span></li>
+        <li>Animation: extra bones that never move no longer cause warnings<span class="version">0.3.96</span></li>
+        <li>Skiff: floats lower, follows the waves, and stays dry inside<span class="version">0.3.95</span></li>
+        <li>Skiff: leans away from the wind, not into it<span class="version">0.3.94</span></li>
+        <li>Water: storm waves are larger across, not just higher<span class="version">0.3.93</span></li>
+      </ul>
+    </div>
+    <div class="day">
+      <div class="date">23 December 2026</div>
+      <ul>
+        <li>Water: distant land no longer shows through tall waves<span class="version">0.3.92</span></li>
+        <li>Boat wakes are foam in the water&#x27;s surface, not particles above it<span class="version">0.3.91</span></li>
+      </ul>
+    </div>
+    <div class="day">
+      <div class="date">22 December 2026</div>
+      <ul>
+        <li>Midgard: fog of war on the maps, saved with the world<span class="version">0.3.90</span></li>
+        <li>Midgard: a full map on M, and a closer, sharper mini map<span class="version">0.3.89</span></li>
+        <li>Skiff: leaning in the wind turns it a little into the wind<span class="version">0.3.88</span></li>
+        <li>Water: distant land&#x27;s outline no longer shows on the waves<span class="version">0.3.87</span></li>
+        <li>Make world 2109915957 Midgard&#x27;s default<span class="version">0.3.86</span></li>
+        <li>Asgard: land from two values, land % and largest land mass (km across), and Save as defaults<span class="version">0.3.85</span></li>
+      </ul>
+    </div>
+    <div class="day">
+      <div class="date">20 December 2026</div>
+      <ul>
+        <li>Build workflow publishes a release build of both platforms to Midgard-Releases (needs the RELEASES_TOKEN secret)<span class="version">0.3.84</span></li>
+        <li>Skiff: a craftable sailing boat, with a wake, wind on the mini map, and the player&#x27;s start saved<span class="version">0.3.83</span></li>
+        <li>Website moves to Gotthorm/Midgard-Releases (gotthorm.github.io/Midgard-Releases): sync_site.sh copies docs/ there<span class="version">0.3.82</span></li>
+      </ul>
+    </div>
     <div class="day">
       <div class="date">19 December 2026</div>
       <ul>
+        <li>publish_release.sh: list the changes with git log --max-count (head broke the pipe under pipefail)<span class="version">0.3.81</span></li>
+        <li>Midgard&#x27;s website (GitHub Pages from docs/) and a script that publishes builds for download<span class="version">0.3.80</span></li>
         <li>Assets.pak leaves out Character/SpacePirate (only tools/character reads it): 114.3 -&gt; 99.7 MB<span class="version">0.3.79</span></li>
         <li>Loot tables: random drops from felling trees and killing creatures, and five new items<span class="version">0.3.78</span></li>
         <li>Chopping: more wood from a felled tree (12 from the big trees, 8 from poplar and birch, 6 from palm and snag)<span class="version">0.3.77</span></li>
