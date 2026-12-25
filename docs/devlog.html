@@ -27,185 +27,202 @@
 <section class="devlog">
   <div class="wrap">
     <h2>Dev log</h2>
-    <p class="lead">Every change to Midgard and its engine, newest first: 238 so far. The number
+    <p class="lead">Every change to Midgard and its engine, newest first: 250 so far. The number
     after each is the version it made.</p>
+    <div class="day">
+      <div class="date">25 December 2026</div>
+      <ul>
+        <li>Multiplayer: two in a boat, names, maps and packages<span class="version">0.4.3</span></li>
+        <li>Multiplayer: the server&#x27;s world is downloaded<span class="version">0.4.2</span></li>
+        <li>Multiplayer: playing together on a server (0.4)<span class="version">0.4.1</span></li>
+      </ul>
+    </div>
     <div class="day">
       <div class="date">24 December 2026</div>
       <ul>
-        <li>Website: the dev log updates with every release; boats, maps and sound on the pages<span class="version">0.3.114</span></li>
-        <li>README: packages are kept 2 days<span class="version">0.3.113</span></li>
-        <li>Build: keep the packages 2 days (they&#x27;re published as releases)<span class="version">0.3.112</span></li>
-        <li>Audio: weather, sea and wildlife<span class="version">0.3.111</span></li>
-        <li>Audio: fires and boats<span class="version">0.3.110</span></li>
-        <li>Audio: voices, trees, items, crafting and the interface<span class="version">0.3.109</span></li>
-        <li>Movement: landing on a slope down at a run counts as landing<span class="version">0.3.108</span></li>
-        <li>Audio: sound engine, footsteps, fighting and the bow<span class="version">0.3.107</span></li>
-        <li>Water: lit by fires<span class="version">0.3.106</span></li>
-        <li>Water: the sea&#x27;s shallows hide their bed<span class="version">0.3.105</span></li>
-        <li>Items: add_torch debug command<span class="version">0.3.104</span></li>
-        <li>Boats: the camera draws back on getting in, by the boat&#x27;s length<span class="version">0.3.103</span></li>
-        <li>Skiff: a torch on the stern that lights at dusk and goes out at dawn<span class="version">0.3.102</span></li>
-        <li>Weather: wind_min debug command keeps the wind at least that strong<span class="version">0.3.101</span></li>
-        <li>Boats: sails closer to the wind and carries its way through a tack<span class="version">0.3.100</span></li>
-        <li>Boats: a rudder that stays where it&#x27;s left, a boat display, and a wake from the bow<span class="version">0.3.99</span></li>
-        <li>Boats: debug test speed, W faster and S slower with the sail down<span class="version">0.3.98</span></li>
-        <li>Boats: spray off the bow, stronger with speed and as the bow drops<span class="version">0.3.97</span></li>
-        <li>Animation: extra bones that never move no longer cause warnings<span class="version">0.3.96</span></li>
-        <li>Skiff: floats lower, follows the waves, and stays dry inside<span class="version">0.3.95</span></li>
-        <li>Skiff: leans away from the wind, not into it<span class="version">0.3.94</span></li>
-        <li>Water: storm waves are larger across, not just higher<span class="version">0.3.93</span></li>
+        <li>Server: saving is the server&#x27;s</li>
+        <li>Server: boats are the server&#x27;s</li>
+        <li>Server: arrows are the server&#x27;s</li>
+        <li>Server: creatures are the server&#x27;s</li>
+        <li>Server: campfires are the server&#x27;s</li>
+        <li>Server: trees and foraging are the server&#x27;s</li>
+        <li>Server: items and inventories are the server&#x27;s</li>
+        <li>Server: the game follows a private server&#x27;s time, waves and weather</li>
+        <li>Server: MidgardServer and the network code, first part of client/server</li>
+        <li>Website: the dev log updates with every release; boats, maps and sound on the pages</li>
+        <li>README: packages are kept 2 days</li>
+        <li>Build: keep the packages 2 days (they&#x27;re published as releases)</li>
+        <li>Audio: weather, sea and wildlife</li>
+        <li>Audio: fires and boats</li>
+        <li>Audio: voices, trees, items, crafting and the interface</li>
+        <li>Movement: landing on a slope down at a run counts as landing</li>
+        <li>Audio: sound engine, footsteps, fighting and the bow</li>
+        <li>Water: lit by fires</li>
+        <li>Water: the sea&#x27;s shallows hide their bed</li>
+        <li>Items: add_torch debug command</li>
+        <li>Boats: the camera draws back on getting in, by the boat&#x27;s length</li>
+        <li>Skiff: a torch on the stern that lights at dusk and goes out at dawn</li>
+        <li>Weather: wind_min debug command keeps the wind at least that strong</li>
+        <li>Boats: sails closer to the wind and carries its way through a tack</li>
+        <li>Boats: a rudder that stays where it&#x27;s left, a boat display, and a wake from the bow</li>
+        <li>Boats: debug test speed, W faster and S slower with the sail down</li>
+        <li>Boats: spray off the bow, stronger with speed and as the bow drops</li>
+        <li>Animation: extra bones that never move no longer cause warnings</li>
+        <li>Skiff: floats lower, follows the waves, and stays dry inside</li>
+        <li>Skiff: leans away from the wind, not into it</li>
+        <li>Water: storm waves are larger across, not just higher</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">23 December 2026</div>
       <ul>
-        <li>Water: distant land no longer shows through tall waves<span class="version">0.3.92</span></li>
-        <li>Boat wakes are foam in the water&#x27;s surface, not particles above it<span class="version">0.3.91</span></li>
+        <li>Water: distant land no longer shows through tall waves</li>
+        <li>Boat wakes are foam in the water&#x27;s surface, not particles above it</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">22 December 2026</div>
       <ul>
-        <li>Midgard: fog of war on the maps, saved with the world<span class="version">0.3.90</span></li>
-        <li>Midgard: a full map on M, and a closer, sharper mini map<span class="version">0.3.89</span></li>
-        <li>Skiff: leaning in the wind turns it a little into the wind<span class="version">0.3.88</span></li>
-        <li>Water: distant land&#x27;s outline no longer shows on the waves<span class="version">0.3.87</span></li>
-        <li>Make world 2109915957 Midgard&#x27;s default<span class="version">0.3.86</span></li>
-        <li>Asgard: land from two values, land % and largest land mass (km across), and Save as defaults<span class="version">0.3.85</span></li>
+        <li>Midgard: fog of war on the maps, saved with the world</li>
+        <li>Midgard: a full map on M, and a closer, sharper mini map</li>
+        <li>Skiff: leaning in the wind turns it a little into the wind</li>
+        <li>Water: distant land&#x27;s outline no longer shows on the waves</li>
+        <li>Make world 2109915957 Midgard&#x27;s default</li>
+        <li>Asgard: land from two values, land % and largest land mass (km across), and Save as defaults</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">20 December 2026</div>
       <ul>
-        <li>Build workflow publishes a release build of both platforms to Midgard-Releases (needs the RELEASES_TOKEN secret)<span class="version">0.3.84</span></li>
-        <li>Skiff: a craftable sailing boat, with a wake, wind on the mini map, and the player&#x27;s start saved<span class="version">0.3.83</span></li>
-        <li>Website moves to Gotthorm/Midgard-Releases (gotthorm.github.io/Midgard-Releases): sync_site.sh copies docs/ there<span class="version">0.3.82</span></li>
+        <li>Build workflow publishes a release build of both platforms to Midgard-Releases (needs the RELEASES_TOKEN secret)</li>
+        <li>Skiff: a craftable sailing boat, with a wake, wind on the mini map, and the player&#x27;s start saved</li>
+        <li>Website moves to Gotthorm/Midgard-Releases (gotthorm.github.io/Midgard-Releases): sync_site.sh copies docs/ there</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">19 December 2026</div>
       <ul>
-        <li>publish_release.sh: list the changes with git log --max-count (head broke the pipe under pipefail)<span class="version">0.3.81</span></li>
-        <li>Midgard&#x27;s website (GitHub Pages from docs/) and a script that publishes builds for download<span class="version">0.3.80</span></li>
-        <li>Assets.pak leaves out Character/SpacePirate (only tools/character reads it): 114.3 -&gt; 99.7 MB<span class="version">0.3.79</span></li>
-        <li>Loot tables: random drops from felling trees and killing creatures, and five new items<span class="version">0.3.78</span></li>
-        <li>Chopping: more wood from a felled tree (12 from the big trees, 8 from poplar and birch, 6 from palm and snag)<span class="version">0.3.77</span></li>
-        <li>Choppable trees: bark-triangle collision up close, stumps, wood, and a saved world state<span class="version">0.3.76</span></li>
-        <li>Round tree trunks: tree colliders are upright cylinders, not boxes<span class="version">0.3.75</span></li>
-        <li>Reliable blocking from the front, heavy blows stagger, one weapon table for all<span class="version">0.3.74</span></li>
-        <li>Stab &quot;range&quot;: no stab at the air after a stun; the creature chases instead<span class="version">0.3.73</span></li>
-        <li>Weapon &quot;concussive&quot;: heavier weapons stun longer, every hit restarts the stun<span class="version">0.3.72</span></li>
-        <li>Weapon table (Weapons.json: damage, speed) and swings aimed by the camera&#x27;s pitch<span class="version">0.3.71</span></li>
+        <li>publish_release.sh: list the changes with git log --max-count (head broke the pipe under pipefail)</li>
+        <li>Midgard&#x27;s website (GitHub Pages from docs/) and a script that publishes builds for download</li>
+        <li>Assets.pak leaves out Character/SpacePirate (only tools/character reads it): 114.3 -&gt; 99.7 MB</li>
+        <li>Loot tables: random drops from felling trees and killing creatures, and five new items</li>
+        <li>Chopping: more wood from a felled tree (12 from the big trees, 8 from poplar and birch, 6 from palm and snag)</li>
+        <li>Choppable trees: bark-triangle collision up close, stumps, wood, and a saved world state</li>
+        <li>Round tree trunks: tree colliders are upright cylinders, not boxes</li>
+        <li>Reliable blocking from the front, heavy blows stagger, one weapon table for all</li>
+        <li>Stab &quot;range&quot;: no stab at the air after a stun; the creature chases instead</li>
+        <li>Weapon &quot;concussive&quot;: heavier weapons stun longer, every hit restarts the stun</li>
+        <li>Weapon table (Weapons.json: damage, speed) and swings aimed by the camera&#x27;s pitch</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">14 December 2026</div>
       <ul>
-        <li>CI: the macOS tarball inside a zip artifact again, so gh run download works<span class="version">0.3.70</span></li>
-        <li>New worlds start on a forested coast, facing the water (positions.json playerFacing)<span class="version">0.3.69</span></li>
-        <li>CI: Midgard only (Asgard no longer built or packaged); packages renamed Midgard-*<span class="version">0.3.68</span></li>
-        <li>Packages carry their data: Assets.pak (assets + shaders), read through asgard::assets<span class="version">0.3.67</span></li>
-        <li>New worlds: player start searched over the whole map; say so when it&#x27;s all sea<span class="version">0.3.66</span></li>
-        <li>Midgard makes a missing world (WorldBuilder library); worlds in the user&#x27;s Terrain folder<span class="version">0.3.65</span></li>
-        <li>CI: actions on Node 24 (the Node 20 deprecation warnings)<span class="version">0.3.64</span></li>
-        <li>README: macOS builds and the CI packages<span class="version">0.3.63</span></li>
-        <li>CI: Windows and macOS packages (Midgard, Asgard, shaders) as downloadable artifacts<span class="version">0.3.62</span></li>
+        <li>CI: the macOS tarball inside a zip artifact again, so gh run download works</li>
+        <li>New worlds start on a forested coast, facing the water (positions.json playerFacing)</li>
+        <li>CI: Midgard only (Asgard no longer built or packaged); packages renamed Midgard-*</li>
+        <li>Packages carry their data: Assets.pak (assets + shaders), read through asgard::assets</li>
+        <li>New worlds: player start searched over the whole map; say so when it&#x27;s all sea</li>
+        <li>Midgard makes a missing world (WorldBuilder library); worlds in the user&#x27;s Terrain folder</li>
+        <li>CI: actions on Node 24 (the Node 20 deprecation warnings)</li>
+        <li>README: macOS builds and the CI packages</li>
+        <li>CI: Windows and macOS packages (Midgard, Asgard, shaders) as downloadable artifacts</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">13 December 2026</div>
       <ul>
-        <li>Inventory with the hot keys, Basic Crafting, stone axe, club and resin<span class="version">0.3.61</span></li>
-        <li>Crafting: a hammer, a crafting menu and campfires that burn wood<span class="version">0.3.60</span></li>
-        <li>Shadows: soft edges from a 12-sample rotated disc (r_shadow_soft 8)<span class="version">0.3.59</span></li>
-        <li>Spawning: half as many orcs and goblins in the forest<span class="version">0.3.58</span></li>
-        <li>Branches, collected as wood; twice as many stones<span class="version">0.3.57</span></li>
-        <li>Inland water: no stepped sheets over low banks; mouths match the sea<span class="version">0.3.56</span></li>
-        <li>Stones: a resource lying on beaches, mountains and by water<span class="version">0.3.55</span></li>
-        <li>Mushrooms: picked in the forest, carried, eaten to heal over time<span class="version">0.3.54</span></li>
-        <li>Ground cover: no more stumps, fallen logs, stones or mushrooms<span class="version">0.3.53</span></li>
-        <li>Moss: a cushion of tiny fronds in place of faceted blobs<span class="version">0.3.52</span></li>
-        <li>Bow: a right click cancels the draw until left is let go<span class="version">0.3.51</span></li>
-        <li>Hotbar: the same icon cells as the inventory panel<span class="version">0.3.50</span></li>
+        <li>Inventory with the hot keys, Basic Crafting, stone axe, club and resin</li>
+        <li>Crafting: a hammer, a crafting menu and campfires that burn wood</li>
+        <li>Shadows: soft edges from a 12-sample rotated disc (r_shadow_soft 8)</li>
+        <li>Spawning: half as many orcs and goblins in the forest</li>
+        <li>Branches, collected as wood; twice as many stones</li>
+        <li>Inland water: no stepped sheets over low banks; mouths match the sea</li>
+        <li>Stones: a resource lying on beaches, mountains and by water</li>
+        <li>Mushrooms: picked in the forest, carried, eaten to heal over time</li>
+        <li>Ground cover: no more stumps, fallen logs, stones or mushrooms</li>
+        <li>Moss: a cushion of tiny fronds in place of faceted blobs</li>
+        <li>Bow: a right click cancels the draw until left is let go</li>
+        <li>Hotbar: the same icon cells as the inventory panel</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">12 December 2026</div>
       <ul>
-        <li>Water: solid shallows, refraction, and a glint scaled by Fresnel<span class="version">0.3.49</span></li>
-        <li>Inventory panel: a 12-slot grid with icons and stacks; arrows run out<span class="version">0.3.48</span></li>
-        <li>Torch: slot 4, a burning light in either hand, and point lights in the engine<span class="version">0.3.47</span></li>
-        <li>Trolls: 2.7 m club-wielders with an overhead bash<span class="version">0.3.46</span></li>
-        <li>Goblins: 1.2 m bow archers, and the player leans into swings at short creatures<span class="version">0.3.45</span></li>
-        <li>Creatures steer round trees while walking<span class="version">0.3.44</span></li>
-        <li>Bow and arrows: slot 3, draw and shoot with the left mouse button<span class="version">0.3.43</span></li>
-        <li>Recoil on shield blocks too, smaller than a stronger arm recoil<span class="version">0.3.42</span></li>
-        <li>Particle effects: a rising sparkle column over items on the ground<span class="version">0.3.41</span></li>
-        <li>Block with the right mouse button: shield or bare arm, with collision<span class="version">0.3.40</span></li>
-        <li>Destroy items left on the ground when their tile unloads<span class="version">0.3.39</span></li>
-        <li>Equipment: the axe and shield as items, slots 1-0, drop and pick up<span class="version">0.3.38</span></li>
-        <li>Stun creatures for 1 s after a hit, delaying their next attack<span class="version">0.3.37</span></li>
+        <li>Water: solid shallows, refraction, and a glint scaled by Fresnel</li>
+        <li>Inventory panel: a 12-slot grid with icons and stacks; arrows run out</li>
+        <li>Torch: slot 4, a burning light in either hand, and point lights in the engine</li>
+        <li>Trolls: 2.7 m club-wielders with an overhead bash</li>
+        <li>Goblins: 1.2 m bow archers, and the player leans into swings at short creatures</li>
+        <li>Creatures steer round trees while walking</li>
+        <li>Bow and arrows: slot 3, draw and shoot with the left mouse button</li>
+        <li>Recoil on shield blocks too, smaller than a stronger arm recoil</li>
+        <li>Particle effects: a rising sparkle column over items on the ground</li>
+        <li>Block with the right mouse button: shield or bare arm, with collision</li>
+        <li>Destroy items left on the ground when their tile unloads</li>
+        <li>Equipment: the axe and shield as items, slots 1-0, drop and pick up</li>
+        <li>Stun creatures for 1 s after a hit, delaying their next attack</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">10 December 2026</div>
       <ul>
-        <li>Faster player slash: skip the clip&#x27;s first 0.4 s<span class="version">0.3.36</span></li>
-        <li>Make world 3292149438 Midgard&#x27;s default<span class="version">0.3.35</span></li>
-        <li>Spawn manager: creatures by biome, time of day and weather<span class="version">0.3.34</span></li>
+        <li>Faster player slash: skip the clip&#x27;s first 0.4 s</li>
+        <li>Make world 3292149438 Midgard&#x27;s default</li>
+        <li>Spawn manager: creatures by biome, time of day and weather</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">9 December 2026</div>
       <ul>
-        <li>Combat hits, health and death for the player and orcs<span class="version">0.3.33</span></li>
-        <li>Player slash on left click, with a hit volume on the axe<span class="version">0.3.32</span></li>
-        <li>Orcs stab while walking after a moving player<span class="version">0.3.31</span></li>
+        <li>Combat hits, health and death for the player and orcs</li>
+        <li>Player slash on left click, with a hit volume on the axe</li>
+        <li>Orcs stab while walking after a moving player</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">8 December 2026</div>
       <ul>
-        <li>Orc creatures driven by behaviour trees from data files<span class="version">0.3.30</span></li>
-        <li>Stabbing clip from FBX, and the orc&#x27;s knife held along the thrust<span class="version">0.3.29</span></li>
-        <li>Midgard --character orc: the orc stands and walks with the Orc clips<span class="version">0.3.28</span></li>
-        <li>Orc character, built in Blender (not used by Midgard yet)<span class="version">0.3.27</span></li>
-        <li>Add five Mixamo animation clips (not used by Midgard yet)<span class="version">0.3.26</span></li>
-        <li>Move the animation clips into Assets/Character/Animations<span class="version">0.3.25</span></li>
+        <li>Orc creatures driven by behaviour trees from data files</li>
+        <li>Stabbing clip from FBX, and the orc&#x27;s knife held along the thrust</li>
+        <li>Midgard --character orc: the orc stands and walks with the Orc clips</li>
+        <li>Orc character, built in Blender (not used by Midgard yet)</li>
+        <li>Add five Mixamo animation clips (not used by Midgard yet)</li>
+        <li>Move the animation clips into Assets/Character/Animations</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">6 December 2026</div>
       <ul>
-        <li>Revert &quot;Sea swells run in to the nearest shore&quot;<span class="version">0.3.24</span></li>
-        <li>Revert &quot;Shore waves head for the coast as a whole, not each inlet and point&quot;<span class="version">0.3.23</span></li>
-        <li>Shore waves head for the coast as a whole, not each inlet and point<span class="version">0.3.22</span></li>
-        <li>Sea swells run in to the nearest shore<span class="version">0.3.21</span></li>
-        <li>README and comments: --repair-water&#x27;s final rules and results<span class="version">0.3.20</span></li>
-        <li>--repair-water: join only cut-off channels, through narrow low ridges, as the lake&#x27;s mouth<span class="version">0.3.19</span></li>
-        <li>Streams and rivers run into their lakes: no shore ridge in channels; Asgard --repair-water<span class="version">0.3.18</span></li>
-        <li>Inland water hides at least 45% of its bed, so shallow streams read as water<span class="version">0.3.17</span></li>
-        <li>Lakes, rivers and streams more opaque<span class="version">0.3.16</span></li>
-        <li>Inland water&#x27;s glint as wide as the sea&#x27;s; trace records the lake, river or stream level<span class="version">0.3.15</span></li>
-        <li>Swimming and the follow camera use the lake, river or stream level where it&#x27;s above the sea<span class="version">0.3.14</span></li>
-        <li>Lakes, rivers and streams drawn near the camera<span class="version">0.3.13</span></li>
-        <li>Fallen log in colour; imported vertex-coloured ground cover keeps its own colours<span class="version">0.3.12</span></li>
-        <li>Shrubs: leaf cards regrouped into uneven clumps instead of domes<span class="version">0.3.11</span></li>
-        <li>Heather: upright stems with bloom spikes in place of blob mounds<span class="version">0.3.10</span></li>
-        <li>New ground cover: cacti, dry tufts, stumps, fallen logs, pebbles, rocks, alpine flowers, reeds<span class="version">0.3.9</span></li>
-        <li>Per-map ground cover densities, set in Asgard and saved with the map<span class="version">0.3.8</span></li>
-        <li>Ground cover grows in clusters, around trees, and fades across borders<span class="version">0.3.7</span></li>
-        <li>Ground cover takes on the ground&#x27;s colour, in lusher and drier patches<span class="version">0.3.6</span></li>
-        <li>Remove the berry shrub from ground cover<span class="version">0.3.5</span></li>
+        <li>Revert &quot;Sea swells run in to the nearest shore&quot;</li>
+        <li>Revert &quot;Shore waves head for the coast as a whole, not each inlet and point&quot;</li>
+        <li>Shore waves head for the coast as a whole, not each inlet and point</li>
+        <li>Sea swells run in to the nearest shore</li>
+        <li>README and comments: --repair-water&#x27;s final rules and results</li>
+        <li>--repair-water: join only cut-off channels, through narrow low ridges, as the lake&#x27;s mouth</li>
+        <li>Streams and rivers run into their lakes: no shore ridge in channels; Asgard --repair-water</li>
+        <li>Inland water hides at least 45% of its bed, so shallow streams read as water</li>
+        <li>Lakes, rivers and streams more opaque</li>
+        <li>Inland water&#x27;s glint as wide as the sea&#x27;s; trace records the lake, river or stream level</li>
+        <li>Swimming and the follow camera use the lake, river or stream level where it&#x27;s above the sea</li>
+        <li>Lakes, rivers and streams drawn near the camera</li>
+        <li>Fallen log in colour; imported vertex-coloured ground cover keeps its own colours</li>
+        <li>Shrubs: leaf cards regrouped into uneven clumps instead of domes</li>
+        <li>Heather: upright stems with bloom spikes in place of blob mounds</li>
+        <li>New ground cover: cacti, dry tufts, stumps, fallen logs, pebbles, rocks, alpine flowers, reeds</li>
+        <li>Per-map ground cover densities, set in Asgard and saved with the map</li>
+        <li>Ground cover grows in clusters, around trees, and fades across borders</li>
+        <li>Ground cover takes on the ground&#x27;s colour, in lusher and drier patches</li>
+        <li>Remove the berry shrub from ground cover</li>
       </ul>
     </div>
     <div class="day">
       <div class="date">5 December 2026</div>
       <ul>
-        <li>Trees past 250 m as billboards; cut-out shadows off by default<span class="version">0.3.4</span></li>
-        <li>Spruce, beech, snag and palm trees; imported ground cover models<span class="version">0.3.3</span></li>
-        <li>Textured trees: bark normal maps and cut-out leaves<span class="version">0.3.2</span></li>
-        <li>Version 0.3<span class="version">0.3.1</span></li>
+        <li>Trees past 250 m as billboards; cut-out shadows off by default</li>
+        <li>Spruce, beech, snag and palm trees; imported ground cover models</li>
+        <li>Textured trees: bark normal maps and cut-out leaves</li>
+        <li>Version 0.3</li>
         <li>Far ground cover as billboards, out to 300 m</li>
         <li>Ground cover levels of detail, and a per-type debug mask</li>
         <li>Far trees as billboards, out to about 1.8 km</li>

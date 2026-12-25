@@ -53,7 +53,7 @@
 <section>
   <div class="wrap">
     <h2>Getting started</h2>
-    <p>Unpack the download and keep its files together: Midgard, the WorldBuilder library and
+    <p>Unpack the download and keep its files together: Midgard, MidgardServer, the WorldBuilder library and
     <code>Assets.pak</code> (all the game's data).</p>
     <p><strong>The first run makes a world.</strong> When there's no world yet, Midgard offers to
     generate one and says about how long it takes. The default world (256 &times; 256 tiles) takes about
@@ -73,12 +73,28 @@
 
 <section>
   <div class="wrap">
+    <h2>Playing together</h2>
+    <p>Up to 8 players can share a world. One of you runs <strong>MidgardServer</strong>, which is in the
+    download, from a command prompt or terminal in the unpacked folder, and keeps it running:</p>
+    <pre>MidgardServer 42 --password something</pre>
+    <p>(On macOS, <code>./MidgardServer</code>.) 42 is the world's seed; a world that isn't there yet is made
+    first. Everyone, whoever runs the server too, then starts Midgard and picks <strong>File &gt; Join
+    Server</strong>: the address of the server's computer (<code>127.0.0.1</code> on the same one), a name and the
+    password. Everyone needs the same version of the game.</p>
+    <p>Over the internet, the server's router has to forward UDP port 27015 to its computer, and the
+    firewall there has to let MidgardServer through. What is sent isn't encrypted. Other players can hurt
+    you, and you them.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <h2>Controls</h2>
     <table>
       <tr><th>W A S D</th><td>Move (Shift to run), Space to jump</td></tr>
       <tr><th>Mouse</th><td>Look; left button to attack (hold to draw the bow), right button to block</td></tr>
       <tr><th>1 &ndash; 0</th><td>Arm the item on that key, or eat it</td></tr>
-      <tr><th>F</th><td>Pick up, add wood to a fire, or get in and out of a boat</td></tr>
+      <tr><th>F</th><td>Pick up, add wood to a fire, or get in and out of a boat (a second player can come along)</td></tr>
       <tr><th>Mouse wheel</th><td>Zoom the camera; V switches between the character and a free-flying camera</td></tr>
       <tr><th>Tab</th><td>Inventory and Basic Crafting</td></tr>
       <tr><th>Hammer</th><td>Armed, a right click opens Advanced Crafting (campfires and boats)</td></tr>
