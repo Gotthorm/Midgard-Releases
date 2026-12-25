@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Downloads - Midgard</title>
-<meta name="description" content="Download Midgard for Windows and macOS.">
+<meta name="description" content="Download Midgard for Windows, macOS and Linux.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,7 +30,7 @@
     <a href="https://github.com/Gotthorm/Midgard-Releases/releases">releases page</a>.</p>
 
     <div class="note">These are early development builds, made by an automated build server, and
-    they haven't been tried on real Windows or Mac hardware yet. Expect rough edges, and please report
+    the Windows and Mac ones haven't been tried on real hardware yet. Expect rough edges, and please report
     what you find.</div>
 
     <div class="downloads">
@@ -45,6 +45,12 @@
         <p>Apple silicon (M1 and later), macOS 13.3 or later. Vulkan runs on Metal through MoltenVK,
         which is included.</p>
         <a class="button" href="https://github.com/Gotthorm/Midgard-Releases/releases/latest/download/Midgard-macos-arm64.tar.gz">Download for macOS</a>
+      </div>
+      <div class="download">
+        <h3>Linux</h3>
+        <p>64-bit (x64), Ubuntu 24.04 or anything as new (glibc 2.39 or later). Needs a graphics driver with
+        Vulkan 1.3 and the Vulkan loader (<code>libvulkan1</code>).</p>
+        <a class="button" href="https://github.com/Gotthorm/Midgard-Releases/releases/latest/download/Midgard-linux-x64.tar.gz">Download for Linux</a>
       </div>
     </div>
   </div>
@@ -64,6 +70,7 @@
     <table>
       <tr><th>Windows</th><td><code>%LOCALAPPDATA%\Midgard\Terrain</code></td></tr>
       <tr><th>macOS</th><td><code>~/Library/Application Support/Midgard/Terrain</code></td></tr>
+      <tr><th>Linux</th><td><code>~/.local/share/Midgard/Terrain</code></td></tr>
     </table>
     <p><strong>macOS:</strong> Midgard isn't notarised. If macOS refuses to open it, run this once in
     the unpacked folder:</p>
@@ -77,7 +84,7 @@
     <p>Up to 8 players can share a world. One of you runs <strong>MidgardServer</strong>, which is in the
     download, from a command prompt or terminal in the unpacked folder, and keeps it running:</p>
     <pre>MidgardServer 42 --password something</pre>
-    <p>(On macOS, <code>./MidgardServer</code>.) 42 is the world's seed; a world that isn't there yet is made
+    <p>(On macOS and Linux, <code>./MidgardServer</code>.) 42 is the world's seed; a world that isn't there yet is made
     first. Everyone, whoever runs the server too, then starts Midgard and picks <strong>File &gt; Join
     Server</strong>: the address of the server's computer (<code>127.0.0.1</code> on the same one), a name and the
     password. Everyone needs the same version of the game.</p>
