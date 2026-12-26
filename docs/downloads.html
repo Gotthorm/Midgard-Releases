@@ -61,8 +61,8 @@
     <h2>Getting started</h2>
     <p>Unpack the download and keep its files together: Midgard, MidgardServer, the WorldBuilder library and
     <code>Assets.pak</code> (all the game's data).</p>
-    <p><strong>The first run makes a world.</strong> When there's no world yet, Midgard offers to
-    generate one and says about how long it takes. The default world (256 &times; 256 tiles) takes about
+    <p><strong>First make a player:</strong> a name, skin colour, hair and beard. Then choose <strong>Play a
+    Local World</strong> and make a new one; Midgard says about how long it takes. The default world (256 &times; 256 tiles) takes about
     20 minutes and 1.2 GB on a 4-core, 8-thread PC. For a small world that's ready in seconds, start
     it with a seed and a size, for example:</p>
     <pre>Midgard 42 --size 32</pre>
@@ -85,8 +85,8 @@
     download, from a command prompt or terminal in the unpacked folder, and keeps it running:</p>
     <pre>MidgardServer 42 --password something</pre>
     <p>(On macOS and Linux, <code>./MidgardServer</code>.) 42 is the world's seed; a world that isn't there yet is made
-    first. Everyone, whoever runs the server too, then starts Midgard and picks <strong>File &gt; Join
-    Server</strong>: the address of the server's computer (<code>127.0.0.1</code> on the same one), a name and the
+    first. Everyone, whoever runs the server too, then starts Midgard, chooses a player and picks <strong>Connect to a
+    Server</strong>: the address of the server's computer (<code>127.0.0.1</code> on the same one) and the
     password. Everyone needs the same version of the game.</p>
     <p>Over the internet, the server's router has to forward UDP port 27015 to its computer, and the
     firewall there has to let MidgardServer through. What is sent isn't encrypted. Other players can hurt
